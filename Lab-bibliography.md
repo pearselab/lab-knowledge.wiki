@@ -1,4 +1,4 @@
-Papers to get started with
+Papers to get started with. Graduate student and undergraduate student versions.
 
 ## Bayesian statistics
 
