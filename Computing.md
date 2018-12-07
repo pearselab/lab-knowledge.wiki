@@ -1,4 +1,4 @@
-Tips and tricks for performing some common tasks on pris
+Tips and tricks for computing, common server tasks
 
 ## Linking directories
 
