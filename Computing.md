@@ -13,3 +13,11 @@ On pris, the two disk drives are located at `/media/bear` and `/media/kaiser`. S
   `ln -s /media/kaiser/share /home/demo_user/kaiser-share`
 
 You can use the `ls` command to make sure the new linked directory has been created.
+
+## Notes on setting up the network card(s)
+* USU IT don't like having the same computer running more than one network connection. 
+* `lsusb` shows all the USB things plugged in, `ifconfig` shows the up (loaded) network connections, and `iwconfig` is your friend for the WiFi cards
+* To enable a connection, run `sudo ifconfig NAME up`. `down` takes it down.
+* To join BLUEZONE, once you've got the card up, try `sudo iconfig essif NAME BLUEZONE`
+* If doing it manually, remember to restart the naming protocol (`sudo dhclient NAME`)
+* `/etc/network/interfaces` is where all the configuration lives. Note that each card needs to be on a separate line, and _bad things_ seem to happen if you try to have two configurations running at once
